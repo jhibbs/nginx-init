@@ -1,0 +1,51 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+
+# Generated configs
+*.conf
+
+# Temp
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Packaging/build
+build/
+dist/
+*.egg-info/
+*.whl
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# Debian package outputs
+debian/.debhelper/
+debian/debhelper-build-stamp
+debian/files
+debian/*.log
+debian/*.substvars
+debian/*/
+*.deb
+*.ddeb
+*.build
+*.buildinfo
+*.changes
+*.dsc
+*.tar.*
+
+# RPM package outputs
+*.rpm
+*.srpm
+rpmbuild/
