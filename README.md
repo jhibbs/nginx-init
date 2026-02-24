@@ -98,6 +98,8 @@ This repo includes starter packaging files for building your own `.deb` and `.rp
 - Debian/Ubuntu (build `.deb`): use the files in [debian](debian)
 - RPM (build `.rpm`): use [packaging/rpm/nginx-init.spec](packaging/rpm/nginx-init.spec)
 
+Build instructions: [packaging/BUILDING.md](packaging/BUILDING.md)
+
 You’ll be prompted for:
 
 - **Domain name**  
