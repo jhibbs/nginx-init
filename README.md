@@ -100,6 +100,8 @@ This repo includes starter packaging files for building your own `.deb` and `.rp
 
 Build instructions: [packaging/BUILDING.md](packaging/BUILDING.md)
 
+Publishing/submission notes: [packaging/PUBLISHING.md](packaging/PUBLISHING.md)
+
 You’ll be prompted for:
 
 - **Domain name**  
